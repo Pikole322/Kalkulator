@@ -1,0 +1,35 @@
+C:\Users\2p\Desktop\kalkulator\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2p\Desktop\kalkulator\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.AssemblyInfoInputs.cache
+C:\Users\2p\Desktop\kalkulator\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.AssemblyInfo.cs
+C:\Users\2p\Desktop\kalkulator\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.csproj.CoreCompileInputs.cache
+C:\Users\2p\Desktop\kalkulator\Kalkulatorteams\Kalkulatorteams\bin\Debug\net9.0\Kalkulatorteams.exe
+C:\Users\2p\Desktop\kalkulator\Kalkulatorteams\Kalkulatorteams\bin\Debug\net9.0\Kalkulatorteams.deps.json
+C:\Users\2p\Desktop\kalkulator\Kalkulatorteams\Kalkulatorteams\bin\Debug\net9.0\Kalkulatorteams.runtimeconfig.json
+C:\Users\2p\Desktop\kalkulator\Kalkulatorteams\Kalkulatorteams\bin\Debug\net9.0\Kalkulatorteams.dll
+C:\Users\2p\Desktop\kalkulator\Kalkulatorteams\Kalkulatorteams\bin\Debug\net9.0\Kalkulatorteams.pdb
+C:\Users\2p\Desktop\kalkulator\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.dll
+C:\Users\2p\Desktop\kalkulator\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\refint\Kalkulatorteams.dll
+C:\Users\2p\Desktop\kalkulator\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.pdb
+C:\Users\2p\Desktop\kalkulator\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.genruntimeconfig.cache
+C:\Users\2p\Desktop\kalkulator\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\ref\Kalkulatorteams.dll
+E:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.GeneratedMSBuildEditorConfig.editorconfig
+E:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.AssemblyInfoInputs.cache
+E:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.AssemblyInfo.cs
+E:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.csproj.CoreCompileInputs.cache
+E:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.dll
+E:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\refint\Kalkulatorteams.dll
+E:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.pdb
+E:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\bin\Debug\net9.0\Kalkulatorteams.exe
+E:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\bin\Debug\net9.0\Kalkulatorteams.deps.json
+E:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\bin\Debug\net9.0\Kalkulatorteams.runtimeconfig.json
+E:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\bin\Debug\net9.0\Kalkulatorteams.dll
+E:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\bin\Debug\net9.0\Kalkulatorteams.pdb
+E:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.genruntimeconfig.cache
+E:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\ref\Kalkulatorteams.dll
+D:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.GeneratedMSBuildEditorConfig.editorconfig
+D:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.AssemblyInfoInputs.cache
+D:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.AssemblyInfo.cs
+D:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.csproj.CoreCompileInputs.cache
+D:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.dll
+D:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\refint\Kalkulatorteams.dll
+D:\Patryk Sokolski\C#\kalkulator.Teams\Kalkulatorteams\Kalkulatorteams\obj\Debug\net9.0\Kalkulatorteams.pdb
